@@ -14,7 +14,7 @@
 | column name    | data type      |  details         |
 |----------------|----------------|------------------|
 | id             | integer        | not null, PK     |
-| userId         | integer        | not null, unique |
+| userId         | integer        | not null, unique, fk |
 | questionId     | integer        | not null, unique |
 | answer         | text           | not null         |
 | createdAt      | timestamp      | not null         |
