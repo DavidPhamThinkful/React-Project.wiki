@@ -4,7 +4,7 @@
   * Users can sign up, log in, and log out.
   * Users can't use certain features without logging in.
   * Logged in users are directed to their profile page which displays all question.
-  * Logged out users are directed to a the home page.
+  * Logged out users are directed to the home page.
 ### 2. Ask Questions
   * user can ask questions
   * user can view asked questions
