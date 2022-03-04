@@ -24,7 +24,7 @@
 | column name    | data type      |  details         |
 |----------------|----------------|------------------|
 | id             | integer        | not null, PK     |
-| ownerId        | integer        | not null, unique |
+| ownerId        | integer        | not null, unique, fk |
 | title          | varchar        | not null, unique |
 | description    | text           | not null         |
 | createdAt      | timestamp      | not null         |
