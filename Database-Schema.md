@@ -10,3 +10,25 @@
 | createdAt      | timestamp      | not null         |
 | updatedAt      | timestamp      | not null         |
 
+# Answer
+| column name    | data type      |  details         |
+|----------------|----------------|------------------|
+| id             | integer        | not null, PK     |
+| userId         | integer        | not null, unique |
+| questionId     | integer        | not null, unique |
+| answer         | text           | not null         |
+| createdAt      | timestamp      | not null         |
+| updatedAt      | timestamp      | not null         |
+
+# Question
+| column name    | data type      |  details         |
+|----------------|----------------|------------------|
+| id             | integer        | not null, PK     |
+| ownerId        | integer        | not null, unique |
+| title          | varchar        | not null, unique |
+| description    | text           | not null         |
+| createdAt      | timestamp      | not null         |
+| updatedAt      | timestamp      | not null         |
+
+
+
