@@ -15,7 +15,7 @@
 |----------------|----------------|------------------|
 | id             | integer        | not null, PK     |
 | userId         | integer        | not null, unique, fk |
-| questionId     | integer        | not null, unique |
+| questionId     | integer        | not null, unique, fk |
 | answer         | text           | not null         |
 | createdAt      | timestamp      | not null         |
 | updatedAt      | timestamp      | not null         |
