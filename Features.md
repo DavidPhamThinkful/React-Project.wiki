@@ -1,5 +1,4 @@
 
-# Feature List
 
 ### 1. New account creation, log in, log out
   * Users can sign up, log in, and log out.
