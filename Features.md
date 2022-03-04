@@ -16,5 +16,5 @@
   * user can edit owned answers
   * user can delete owned answers
 ### 4. Search for Questions
-  * guests and users can use search bar to search for question using provided parameters
+  * users can use search bar to search for question using provided parameters
   * filter by different methods
