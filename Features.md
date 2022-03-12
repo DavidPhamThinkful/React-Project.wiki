@@ -15,6 +15,3 @@
   * user can view answers for specified question
   * user can edit owned answers
   * user can delete owned answers
-### 4. Search for Questions
-  * users can use search bar to search for question using provided parameters
-  * filter by different methods
